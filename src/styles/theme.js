@@ -2,12 +2,12 @@ import { makeStyles } from "@mui/styles";
 
 export const PortfolioStyles = makeStyles({
   root: {
+    position: "relative",
+    overflow: "hidden",
     background: "#090912",
     minHeight: "100vh",
     color: "#fff",
-    fontFamily: "Inter, sans-serif",
   },
-
   appBar: {
     position: "fixed",
     top: 0,
@@ -107,14 +107,72 @@ export const PortfolioStyles = makeStyles({
   },
 
   container: {
+    position: "relative",
+    zIndex: 2,
     minHeight: "100vh",
     display: "flex",
     alignItems: "center",
+    justifyContent: "center",
+    flexDirection: "column",
     padding: "120px 60px 80px",
 
     "@media (max-width:768px)": {
-      minHeight: "auto",
       padding: "85px 20px 70px",
+    },
+  },
+  starsContainer: {
+    position: "absolute",
+    inset: 0,
+    overflow: "hidden",
+    pointerEvents: "none",
+  },
+
+  star: {
+    position: "absolute",
+    borderRadius: "50%",
+    background: "#fff",
+    boxShadow: "0 0 6px rgba(255,255,255,.8)",
+    animation: "$starMove linear infinite",
+
+    "&:nth-child(3n)": {
+      background: "#8be9fd",
+    },
+
+    "&:nth-child(5n)": {
+      background: "#ffd54f",
+    },
+
+    "&:nth-child(7n)": {
+      background: "#ffffff",
+    },
+
+    "&:nth-child(9n)": {
+      background: "#bb86fc",
+    },
+  },
+  "@keyframes starMove": {
+    "0%": {
+      transform: "translateY(0px)",
+    },
+
+    "100%": {
+      transform: "translateY(-120vh)",
+    },
+  },
+  "@keyframes twinkle": {
+    "0%": {
+      opacity: 0.2,
+      transform: "scale(.8)",
+    },
+
+    "50%": {
+      opacity: 1,
+      transform: "scale(1.5)",
+    },
+
+    "100%": {
+      opacity: 0.3,
+      transform: "scale(1)",
     },
   },
   heroGrid: {
@@ -1809,5 +1867,5 @@ export const PortfolioStyles = makeStyles({
     fontSize: "0.85rem",
     color: "#9CA3AF",
     textAlign: "center",
-},
+  },
 });

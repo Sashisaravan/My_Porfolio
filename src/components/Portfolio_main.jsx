@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useState, useRef } from "react";
 import {
   AppBar,
   Toolbar,
@@ -28,14 +28,31 @@ import ProjectsSection from "../components/ProjectsSection";
 import ExperienceSection from "../components/ExperienceSection";
 import ContactSection from "../components/ContactSection";
 import FooterSection from "../components/Footer";
+import {
+  FaReact,
+  FaNodeJs,
+  FaHtml5,
+  FaCss3Alt,
+  FaGitAlt,
+} from "react-icons/fa";
+
+import {
+  SiJavascript,
+  SiTypescript,
+  SiMongodb,
+  SiRedux,
+} from "react-icons/si";
 
 export default function PortfolioMain() {
   const classes = PortfolioStyles();
   const [mobileMenu, setMobileMenu] = useState(false);
   const [activeMenu, setActiveMenu] = useState("home");
 
+  const isScrolling = useRef(false);
+
   const handleNavigation = (id) => {
     setActiveMenu(id);
+    isScrolling.current = true;
 
     document.getElementById(id)?.scrollIntoView({
       behavior: "smooth",
@@ -43,6 +60,11 @@ export default function PortfolioMain() {
     });
 
     setMobileMenu(false);
+
+    // Allow scroll listener again after animation
+    setTimeout(() => {
+      isScrolling.current = false;
+    }, 700);
   };
 
   useEffect(() => {
@@ -53,35 +75,31 @@ export default function PortfolioMain() {
       "projects",
       "experience",
       "contact",
-      "footer"
+      "footer",
     ];
 
     const handleScroll = () => {
-      const scrollPosition = window.scrollY + 120;
+      if (isScrolling.current) return;
+
+      const scrollPosition = window.scrollY + 150;
 
       let current = "home";
 
-      sections.forEach((id) => {
+      for (const id of sections) {
         const section = document.getElementById(id);
 
-        if (!section) return;
-
-        if (scrollPosition >= section.offsetTop) {
+        if (section && scrollPosition >= section.offsetTop) {
           current = id;
         }
-      });
-
-      if (current !== activeMenu) {
-        setActiveMenu(current);
       }
+
+      setActiveMenu((prev) => (prev !== current ? current : prev));
     };
 
     window.addEventListener("scroll", handleScroll);
 
-    return () => {
-      window.removeEventListener("scroll", handleScroll);
-    };
-  }, [activeMenu]);
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
 
   const scrollToSection = (id) => {
     document.getElementById(id)?.scrollIntoView({
@@ -104,6 +122,23 @@ export default function PortfolioMain() {
 
   return (
     <div className={classes.root}>
+      <div className={classes.starsContainer}>
+        {Array.from({ length: 350 }).map((_, i) => (
+          <span
+            key={i}
+            className={classes.star}
+            style={{
+              left: `${Math.random() * 100}%`,
+              top: `${Math.random() * 100}%`,
+              width: `${Math.random() * 3 + 1}px`,
+              height: `${Math.random() * 3 + 1}px`,
+              animationDuration: `${20 + Math.random() * 50}s`,
+              animationDelay: `-${Math.random() * 60}s`,
+              opacity: 0.2 + Math.random() * 0.8,
+            }}
+          />
+        ))}
+      </div>
       <nav className={classes.appBar}>
         <div className={classes.toolbar}>
           <div className={classes.logo}>
@@ -199,6 +234,7 @@ export default function PortfolioMain() {
           </div>
         </>
       </nav>
+
       <section id="home" className={classes.container}>
         <div className={classes.heroGrid}>
           <div className={classes.leftSection}>
