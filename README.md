@@ -1,16 +1,33 @@
-# React + Vite
+# Sashi Saravan — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My personal portfolio website showcasing my experience, skills, projects, and work as a **Product Engineer / Frontend Developer**.
 
-Currently, two official plugins are available:
+🌐 **Live Portfolio:** [Sashi Saravan Portfolio](https://sashi-saravan-portfolio.vercel.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 About
 
-## React Compiler
+I’m a Product Engineer with **2+ years of startup experience**, focused on building responsive, scalable, and user-friendly web applications.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+I enjoy turning ideas and designs into clean, functional products with a strong focus on **UI/UX, performance, and maintainable code**.
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* **Frontend:** React.js, JavaScript, TypeScript, HTML5, CSS3
+* **UI Libraries:** Material UI, Bootstrap
+* **State Management:** Redux Toolkit
+* **Backend:** Node.js, ASP.NET Core, REST APIs
+* **Database:** Microsoft SQL Server, T-SQL
+* **Charts & Maps:** Chart.js, Recharts, Leaflet
+* **Tools:** Git, GitLab, VS Code, Postman
+* **Build Tool:** Vite
+
+## ✨ Portfolio Highlights
+
+* Professional experience and career journey
+* Featured projects
+* Technical skills and expertise
+* Certifications
+* Education
+* Contact information
+* Responsive design for desktop and mobile
+
