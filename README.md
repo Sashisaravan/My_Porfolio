@@ -31,46 +31,33 @@ I enjoy turning ideas and designs into clean, functional products with a strong 
 * Contact information
 * Responsive design for desktop and mobile
 
-* ## 📂 Project Structure
+## 📂 Project Structure
 
 ```text
 My_Portfolio/
 │
-├── public/
-│
 ├── src/
-│   │
 │   ├── components/
 │   │   ├── About.jsx
 │   │   ├── ContactSection.jsx
 │   │   ├── ExperienceSection.jsx
-│   │   ├── Footer.jsx
-│   │   ├── Portfolio_main.jsx
 │   │   ├── ProjectsSection.jsx
-│   │   └── SkillSection.jsx
+│   │   ├── SkillSection.jsx
+│   │   └── Portfolio_main.jsx
 │   │
 │   ├── server/
 │   │   ├── routes/
 │   │   │   └── contact.js
-│   │   ├── .env
-│   │   ├── package-lock.json
-│   │   ├── package.json
 │   │   └── server.js
 │   │
 │   ├── styles/
-│   │
-│   ├── App.css
 │   ├── App.jsx
-│   ├── index.css
 │   └── main.jsx
 │
-├── .gitignore
-├── README.md
-├── eslint.config.js
-├── index.html
-├── package-lock.json
+├── public/
 ├── package.json
-└── vite.config.js
+├── vite.config.js
+└── README.md
 ```
 
 
