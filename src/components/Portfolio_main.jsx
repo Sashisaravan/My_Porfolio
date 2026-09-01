@@ -256,7 +256,7 @@ export default function PortfolioMain() {
 
             <div className={`${classes.topbandbutton}`}>
               <a
-                href="https://drive.google.com/file/d/1n4WsuMqwcxm6bzzNVfhG9wDyPmjWUueA/view?usp=sharing"
+                href="https://drive.google.com/file/d/1kN2eLtDGvqu3ekxZHN9Bfhs6ImYXvzqn/view?usp=sharing"
                 target="_blank"
                 rel="noopener noreferrer"
                 className={classes.resumeButton}
