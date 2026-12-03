@@ -360,16 +360,12 @@ export const PortfolioStyles = makeStyles({
   },
 
   profileCircle: {
-    width: 420,
-    height: 420,
+    width: 425,
+    height: 475,
     borderRadius: "50%",
     overflow: "hidden",
     position: "relative",
     padding: 6,
-
-    background:
-      "linear-gradient(135deg,#7C3AED,#8B5CF6,#3B82F6)",
-
     boxShadow: `
       0 0 70px rgba(124,58,237,.35),
       0 25px 60px rgba(0,0,0,.55)
